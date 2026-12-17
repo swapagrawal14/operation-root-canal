@@ -6,7 +6,7 @@ A pen-on-paper endodontics game. Read the case, trace your access, find the cana
 - Patient charts with FDI tooth numbers
 - Viva-only practice mode, logbook, achievements, and a daily challenge
 
-Play: open `index.html` in any modern browser (desktop or mobile).
+Landing page: `index.html`. The game: `play/index.html`. Open either in any modern browser (desktop or mobile).
 
 For learning and fun. Not a substitute for clinical training.
 
