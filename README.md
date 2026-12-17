@@ -1,0 +1,13 @@
+# Operation Root Canal
+
+A pen-on-paper endodontics game. Read the case, trace your access, find the canals, shape them to working length, check on the IOPA, irrigate, obturate, and face the viva.
+
+- 6 teeth, from a maxillary central incisor to a C-shaped mandibular second molar
+- Patient charts with FDI tooth numbers
+- Viva-only practice mode, logbook, achievements, and a daily challenge
+
+Play: open `index.html` in any modern browser (desktop or mobile).
+
+For learning and fun. Not a substitute for clinical training.
+
+Dr. Swapnil Agrawal, BDS
